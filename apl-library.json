@@ -1,0 +1,20 @@
+{
+  "name": "acspy",
+  "package": "ACSpy",
+  "version": "1.0.0",
+  "title": "مكتبة acspy — مكتبة acspy للغة APL للغة APL",
+  "description": "مكتبة acspy للغة APL. كلمات عربية للغة APL تلف حزمة acspy.",
+  "entry": "acspy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ACSpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "acspy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-acspy"
+}
